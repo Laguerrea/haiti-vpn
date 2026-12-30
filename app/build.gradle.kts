@@ -1,4 +1,3 @@
-
 plugins {
     id("com.android.application") version "8.7.3"
     id("org.jetbrains.kotlin.android") version "2.0.21"
@@ -17,9 +16,6 @@ android {
     }
 }
 
-    namespace = "com.worldvpn.app"
-    compileSdk = 35
-
     defaultConfig {
         applicationId = "com.worldvpn.app"
         minSdk = 23
@@ -27,10 +23,7 @@ android {
         versionCode = 1
         versionName = "1.0"
     }
-
-    namespace = "com.worldvpn.app"
-    compileSdk = 35
-
+}
     defaultConfig {
         applicationId = "com.worldvpn.app"
         minSdk = 23
