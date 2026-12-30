@@ -15,6 +15,18 @@ android {
         versionCode = 1
         versionName = "1.0"
     }
+}
+
+    namespace = "com.worldvpn.app"
+    compileSdk = 35
+
+    defaultConfig {
+        applicationId = "com.worldvpn.app"
+        minSdk = 23
+        targetSdk = 35
+        versionCode = 1
+        versionName = "1.0"
+    }
 
     namespace = "com.worldvpn.app"
     compileSdk = 35
